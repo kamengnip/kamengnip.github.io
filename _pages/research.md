@@ -64,6 +64,7 @@ Selected Awards
 Professional Services
 ------
 #### Invited referees
+* Production and Operations Management
 * Acta Mathematicae Applicatae Sinica (应用数学学报 in Chinese)
 * International Journal of Foundations of Computer Science
 * The 20th Conference on Web and Internet Economics (WINE) 2024
