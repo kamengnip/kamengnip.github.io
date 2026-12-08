@@ -64,6 +64,7 @@ Selected Awards
 Professional Services
 ------
 #### Invited referees
+* Industrial Engineering and Management (工业工程与管理 in Chinese)
 * Production and Operations Management
 * Acta Mathematicae Applicatae Sinica (应用数学学报 in Chinese)
 * International Journal of Foundations of Computer Science
